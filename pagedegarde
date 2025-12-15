@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>CRE Paranormal – Centre de Recherche et d’Études du Paranormal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: "Georgia", serif;
+      background-color: #0b0b0b;
+      color: #e6e6e6;
+      line-height: 1.6;
+    }
+    header {
+      padding: 80px 20px;
+      text-align: center;
+      background: radial-gradient(circle at top, #1a1a1a, #000);
+    }
+    header h1 {
+      font-size: 3em;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+    header h2 {
+      font-weight: normal;
+      font-size: 1.2em;
+      opacity: 0.8;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 20px;
+      border-top: 1px solid #222;
+      border-bottom: 1px solid #222;
+    }
+    nav a {
+      color: #e6e6e6;
+      text-decoration: none;
+      font-size: 0.95em;
+      letter-spacing: 1px;
+    }
+    nav a:hover {
+      opacity: 0.7;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    h3 {
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+    .cta {
+      background-color: #111;
+      padding: 30px;
+      border-left: 3px solid #666;
+      margin-top: 30px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      background-color: #0f0f0f;
+      border: 1px solid #333;
+      color: #e6e6e6;
+      font-family: inherit;
+    }
+    button {
+      background-color: #222;
+      color: #e6e6e6;
+      border: 1px solid #444;
+      padding: 12px 25px;
+      cursor: pointer;
+      letter-spacing: 1px;
+    }
+    button:hover {
+      background-color: #333;
+    }
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.8em;
+      opacity: 0.6;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>CRE PARANORMAL</h1>
+  <h2>Centre de Recherche et d’Études du Paranormal</h2>
+  <p><em>Observer l’invisible</em></p>
+</header>
+
+<nav>
+  <a href="#temoignages">Témoignages</a>
+  <a href="#recherches">Recherches</a>
+  <a href="#club">Le CRE</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="temoignages">
+  <h3>Recherche de témoignages</h3>
+  <p>
+    Vous avez été témoin de phénomènes inexpliqués : bruits, apparitions,
+    sensations de présence, événements étranges liés à un lieu ou à une période précise ?
+  </p>
+  <p>
+    Même si vous doutez. Même si vous n’avez aucune certitude.
+    <strong>Votre témoignage nous intéresse.</strong>
+  </p>
+
+  <div class="cta">
+    <h4>Déposer un témoignage</h4>
+    <form>
+      <input type="text" placeholder="Lieu (ville, type d’endroit)" />
+      <input type="text" placeholder="Date ou période" />
+      <textarea rows="6" placeholder="Décrivez précisément ce que vous avez vécu"></textarea>
+      <input type="text" placeholder="Était-ce récurrent ? Y avait-il d’autres témoins ?" />
+      <button type="submit">Envoyer le témoignage</button>
+    </form>
+    <p style="font-size:0.8em; opacity:0.7;">
+      Les témoignages peuvent rester anonymes. Aucun jugement. Aucune publication sans accord.
+    </p>
+  </div>
+</section>
+
+<section id="recherches">
+  <h3>Recherches & observations</h3>
+  <p>
+    Le CRE Paranormal documente des lieux, des phénomènes et des t
